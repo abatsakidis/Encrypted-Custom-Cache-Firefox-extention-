@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="utf-8" />
+  <title>Encrypted Cache – Options</title>
+  <style>
+    body { font-family: system-ui, sans-serif; margin: 2rem; }
+    .card { max-width: 640px; padding: 1rem 1.25rem; border: 1px solid #ddd; border-radius: 12px; }
+    label { display: block; margin-top: 0.75rem; font-weight: 600; }
+    input[type=password] { width: 100%; padding: 0.5rem; border: 1px solid #ccc; border-radius: 8px; }
+    button { margin-top: 1rem; padding: 0.5rem 0.75rem; border: none; border-radius: 8px; cursor: pointer; }
+    .row { display: flex; gap: 0.5rem; align-items: center; }
+    .muted { color: #666; font-size: 0.9rem; }
+    .ok { color: #0a7; }
+    .err { color: #b00; }
+  </style>
+</head>
+<body>
+  <div class="card">
+    <h2>Encrypted Custom Cache</h2>
+    <p class="muted">Set a passphrase to encrypt cached responses. Changing the passphrase will make previous entries unreadable unless you keep the old one.</p>
+
+    <label for="pw">Passphrase</label>
+    <input id="pw" type="password" placeholder="Enter passphrase" />
+
+    <div class="row">
+      <button id="save">Save Passphrase</button>
+      <span id="status"></span>
+    </div>
+
+    <hr />
+    <div class="row">
+      <button id="clear">Clear Cached Data</button>
+      <span class="muted">Removes all stored entries.</span>
+    </div>
+  </div>
+
+  <script src="options.js"></script>
+</body>
+</html>
