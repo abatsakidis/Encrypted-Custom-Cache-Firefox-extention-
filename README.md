@@ -45,7 +45,7 @@ A Firefox extension that intercepts GET responses, stores an **encrypted copy** 
 
 ## 📄 Screenshots
 
-![App Screenshot](./screenshot/screen01.jpg)
+![App Screenshot](./screenshot/screen.jpg)
 
 ---
 
